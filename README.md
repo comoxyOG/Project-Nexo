@@ -3,7 +3,7 @@
 **Project Nexo is an OG Fortnite private server for Chapter 1 Season 6 (v6.21).** It includes a custom launcher, backend, and DLLs, all built from scratch.
 
 **Project NEXO has released! (9/20/26)**
-**Current version: Project NEXO 1.1.2**
+**Current version: Project NEXO 1.1.5**
 
 
 
